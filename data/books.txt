@@ -1,0 +1,8 @@
+1|Java Programming|Herbert Schildt|5|3
+2|Database Management System|Raghu Ramakrishnan|4|2
+3|Clean Code|Robert C. Martin|3|2
+4|Operating System Concepts|Abraham Silberschatz|4|3
+5|Computer Networks|Andrew S. Tanenbaum|3|3
+6|Python Crash Course|Eric Matthes|2|2
+7|The C Programming Language|Dennis Ritchie|3|2
+8|Introduction to Algorithms|Thomas H. Cormen|2|2
